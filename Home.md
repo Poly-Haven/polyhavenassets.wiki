@@ -1,5 +1,10 @@
 # Basic Usage
 
+Here's a short video on how to install the add-on, which also covers initial setup and basic usage: https://youtu.be/ku_xv6WV6UE
+
+TLDW:
+
+0. Install the zip file.
 1. After enabling the add-on, [add a new Asset Library](https://file.coffee/u/sPrJY2-9578l2WjmmOA3n.png) in your preferences called `Poly Haven`. This is where assets will be downloaded to.
 2. Open the asset browser editor and select the Poly Haven library at the top left.
 3. Click the ***Fetch Assets*** button in the header of the asset browser.
