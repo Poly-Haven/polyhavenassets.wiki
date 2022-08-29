@@ -11,4 +11,4 @@ TLDW:
 4. After the initial download (which currently is around 3.3GB), simply drag and drop the assets into your scene.
 5. We release new assets almost daily, so you can click that *Fetch Assets* button any time to download new assets.
 
-*More thorough documentation coming soon!*
+If you're having issues downloading assets, please check the [troubleshooting guide](https://github.com/Poly-Haven/polyhavenassets/wiki/Download-Troubleshooting).
