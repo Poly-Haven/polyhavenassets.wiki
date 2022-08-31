@@ -22,9 +22,7 @@ While generally not recommended, you can try to disable SSL verification complet
 
 # ValueError: '/Volumes/...' is not in the subpath of '...' OR one path is relative and the other is absolute.
 
-This error is specific to some Mac users. A cause and solution for this issue is still being investigated, but it seems to be resolved by deleting all downloaded files as well as any assets you dragged into Blender, and re-downloading the asset library.
-
-If working on the same scene file where you experienced errors before, you may need to change the asset browser's mode from the default `Append (Reuse Data)` to simply `Append` to avoid reusing any image datablocks that may still be present.
+This issue has been fixed in `v1.0.3` - please check for updates in your user preferences!
 
 # Other issues
 
