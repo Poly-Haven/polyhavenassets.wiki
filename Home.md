@@ -50,3 +50,13 @@ This analyses the objects you have the material assigned to and calculates the a
 Almost all of our materials are designed to be used with real mesh displacement, using tessellation/adaptive subdivision.
 
 There are a few settings to change in Blender and modifiers to set up in order to get this working correctly. Rather than doing that manually, there is a **Set up displacement** button in the material panel.
+
+## Editing Models
+
+Models are imported as collection instances. If you need to edit the model at all, simply select it and press `Ctrl-A` -> `Make Instances Real`.
+
+You'll still be able to edit the object's texture resolution (now located in the Material settings instead of the Object settings), on a per-material basis.
+
+# Have a question?
+
+Feel free to shoot us a message on the Blender Market!
