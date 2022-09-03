@@ -26,7 +26,7 @@ This issue has been fixed in `v1.0.3` - please check for updates in your user pr
 
 # Asset Browser is Empty
 
-The first thing to check it that you are using a compatible Blender version. This add-on requires Blender 3.2 or higher.
+The first thing to check is that you are using a compatible Blender version. This add-on requires **Blender 3.2** or higher.
 
 If you are using a compatible version, then check the [Info Editor](https://docs.blender.org/manual/en/latest/editors/info_editor.html) for error messages when clicking the *Fetch Assets* button, you may be having one of the issues above.
 
