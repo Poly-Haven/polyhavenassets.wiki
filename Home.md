@@ -12,7 +12,7 @@ Here's a short video on how to install the add-on, which also covers initial set
 3. Click the ***Fetch Assets*** button in the header of the asset browser.
 4. After the initial download (which currently is around 3.3GB), simply drag and drop the assets into your scene.
 
-If you're having issues downloading assets, please check the [troubleshooting guide](https://github.com/Poly-Haven/polyhavenassets/wiki/Download-Troubleshooting).
+If you're having issues downloading assets, please check the [troubleshooting guide](https://github.com/Poly-Haven/polyhavenassets/wiki/Troubleshooting).
 
 ## Changing asset resolutions
 
