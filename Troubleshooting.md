@@ -26,11 +26,13 @@ This issue has been fixed in `v1.0.3` - please check for updates in your user pr
 
 # Asset Browser is Empty
 
-The first thing to check is that you are using a compatible Blender version. This add-on requires **Blender 3.2** or higher.
+The first thing to check is that you are using a compatible Blender version. This add-on requires **Blender 3.2** or higher. Also make sure you are using the latest version of the add-on by checking for updates in the add-on preferences.
 
 If you are using a compatible version, then check the [Info Editor](https://docs.blender.org/manual/en/latest/editors/info_editor.html) for error messages when clicking the *Fetch Assets* button, you may be having one of the issues above.
 
-If you don't see any error messages in the Info Editor, the last place to check is the system console. On Windows this can be shown with the button in the [Window menu](https://i.stack.imgur.com/hK3bu.jpg). On Linux & Mac, you'll need to [launch Blender from a terminal](https://docs.blender.org/manual/en/latest/advanced/command_line/launch/index.html). Any uncought errors will be shown there and may help you understand the issue. If not, feel free to [create a new issue here](https://github.com/Poly-Haven/polyhavenassets/issues) so we can help figure it out.
+If you don't see any error messages in the Info Editor, try delete the contents of your asset library folder and re-fetch all the assets again.
+
+Finally, the last place to check is the system console. On Windows this can be shown with the button in the [Window menu](https://i.stack.imgur.com/hK3bu.jpg). On Linux & Mac, you'll need to [launch Blender from a terminal](https://docs.blender.org/manual/en/latest/advanced/command_line/launch/index.html). Any uncought errors will be shown there and may help you understand the issue. If not, feel free to [create a new issue here](https://github.com/Poly-Haven/polyhavenassets/issues) so we can help figure it out.
 
 # Other issues
 
