@@ -24,6 +24,20 @@ While generally not recommended, you can try to disable SSL verification complet
 
 This issue has been fixed in `v1.0.3` - please check for updates in your user preferences!
 
+# There is no "Fetch Assets" Button
+
+First double checke that this add-on is enabled, you've created a new asset library called exactly `Poly Haven`, and you've selected this library from the dropdown menu in the asset browser.
+
+If there's still no *Fetch assets* button in the header, then this is likely **caused by another add-on overriding the UI** and removing our button.
+
+Known add-ons that may cause issues with ours are:
+
+* Asset Management:PyClone
+
+If it's not that, then you'll have to try and find which one it is by slowly disabling other add-ons that you have enabled. Perhaps start with any add-ons that modify the Blender UI, such as panel organizers or other asset browser related tools.
+
+**Once you do find the culprit, please let us know** by [creating an issue](https://github.com/Poly-Haven/polyhavenassets/issues/new) so that we can look into creating a workaround or resolving the incompatibility.
+
 # Asset Browser is Empty
 
 The first thing to check is that you are using a compatible Blender version. This add-on requires **Blender 3.2** or higher. Also make sure you are using the latest version of the add-on by checking for updates in the add-on preferences.
