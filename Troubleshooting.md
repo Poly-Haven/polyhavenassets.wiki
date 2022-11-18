@@ -46,7 +46,7 @@ If you are using a compatible version, then check the [Info Editor](https://docs
 
 If you don't see any error messages in the Info Editor, try delete the contents of your asset library folder and re-fetch all the assets again.
 
-Finally, the last place to check is the system console. On Windows this can be shown with the button in the [Window menu](https://i.stack.imgur.com/hK3bu.jpg). On Linux & Mac, you'll need to [launch Blender from a terminal](https://docs.blender.org/manual/en/latest/advanced/command_line/launch/index.html). Any uncaught errors will be shown there and may help you understand the issue. If not, feel free to [create a new issue here](https://github.com/Poly-Haven/polyhavenassets/issues) so we can help figure it out.
+Finally, the last place to check is the system console. On Windows this can be shown with the button in the [Window menu](https://i.stack.imgur.com/hK3bu.jpg). On Linux & Mac, you'll need to [launch Blender from a terminal](https://docs.blender.org/manual/en/latest/advanced/command_line/launch/index.html). Any uncaught errors will be shown there and may help you understand the issue. If not, feel free to [create a new issue here](https://github.com/Poly-Haven/polyhavenassets/issues/new?assignees=&labels=&template=bug_report.md&title=) so we can help figure it out.
 
 # Other issues
 
