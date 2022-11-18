@@ -50,5 +50,5 @@ Finally, the last place to check is the system console. On Windows this can be s
 
 # Other issues
 
-If you're experiencing any other problems while using the add-on, please [create a new issue here](https://github.com/Poly-Haven/polyhavenassets/issues). Be sure to include the full error message and explain what you did to get there.
+If you're experiencing any other problems while using the add-on, please [create a new issue here](https://github.com/Poly-Haven/polyhavenassets/issues/new?assignees=&labels=&template=bug_report.md&title=). Be sure to include the full error message and explain what you did to get there.
 
