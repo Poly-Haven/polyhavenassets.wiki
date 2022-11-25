@@ -1,5 +1,13 @@
 Are you having issues downloading or using our assets with [our Blender add-on](https://blendermarket.com/products/poly-haven-asset-browser)? This guide is for you!
 
+# Thumbnails are always loading slowly
+
+Usually thumbnails will take a few seconds to load the first time you see them, and from then on appear practically instantly.
+
+If your thumbnails are always loading slowly, try upgrading to Blender 3.4+. 
+
+If that doesn't help, it may be that your hard drive is too slow. Unfortunately there's little we can do about this as it's a core part of Blender itself and not a feature of our add-on. Please make a bug report on developer.blender.org (inside Blender > Help menu > Report a Bug) and let us know when you do so we can follow along.
+
 # Connection errors
 
 Our image CDN seems to be blocked in China and Turkey for some users, which may result in connection errors being shown when trying to fetch assets.
