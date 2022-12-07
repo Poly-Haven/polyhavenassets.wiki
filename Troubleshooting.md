@@ -1,5 +1,9 @@
 Are you having issues downloading or using our assets with [our Blender add-on](https://blendermarket.com/products/poly-haven-asset-browser)? This guide is for you!
 
+# There are no categories in the sidebar!
+
+This sometimes happens the first time you install the add-on and download the assets. Simply restarting Blender will make the categories/catalogs show up.
+
 # Thumbnails are always loading slowly
 
 Usually thumbnails will take a few seconds to load the first time you see them, and from then on appear practically instantly.
