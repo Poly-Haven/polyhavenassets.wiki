@@ -58,6 +58,16 @@ If you don't see any error messages in the Info Editor, try delete the contents 
 
 Finally, the last place to check is the system console. On Windows this can be shown with the button in the [Window menu](https://i.stack.imgur.com/hK3bu.jpg). On Linux & Mac, you'll need to [launch Blender from a terminal](https://docs.blender.org/manual/en/latest/advanced/command_line/launch/index.html). Any uncaught errors will be shown there and may help you understand the issue. If not, feel free to [create a new issue here](https://github.com/Poly-Haven/polyhavenassets/issues/new?assignees=&labels=&template=bug_report.md&title=) so we can help figure it out.
 
+# Assets appear pink or will not import
+
+Pink textures in Blender indicate that it cannot load the file it is looking for. Occasionally this can be caused by moving your asset library around or accidentally deleting files.
+
+Whatever the cause, you can fix this by Revalidating your files:
+
+![2023-01-10_15-49-46](https://user-images.githubusercontent.com/5604661/211568732-73bac564-f243-468d-ab42-793677358fce.png)
+
+This will force-check all assets are what they should be, having the correct metadata and file hashes.
+
 # Other issues
 
 If you're experiencing any other problems while using the add-on, please [create a new issue here](https://github.com/Poly-Haven/polyhavenassets/issues/new?assignees=&labels=&template=bug_report.md&title=). Be sure to include the full error message and explain what you did to get there.
